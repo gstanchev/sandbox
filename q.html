@@ -1,0 +1,41 @@
+<html>
+<body>
+
+<h1>Coding Lesson #3: Loops</h1>
+
+<button onclick="quiz2Me()">Quiz Me</button>
+
+
+<script>
+
+function quiz2Me() {
+  var x = 5;
+  var y=2;
+  askQuestion('What is ${x} + ${y}?', x + y);
+}
+
+function askQuestion(questionText, questionAnswer) {
+  var answer = prompt(questionText);
+  
+  while (answer != questionAnswer) {
+    alert(`Wrong! The correct answer was ${questionAnswer}.`);
+    answer = prompt(questionText);
+  }
+  alert("Correct!");
+}
+
+/**
+ * This function adds content to the page
+ * @param elementId - the ID of the page element we want to add content to
+ * @param message - the content we want to add to the page
+ */
+function writeToPage(elementId, message) {
+  document.getElementById(elementId).innerHTML = message;
+}
+
+</script>
+
+</body>
+</html>
+</html>
+</html>
